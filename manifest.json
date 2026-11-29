@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-17T07:29:51.342Z",
+ "generatedAt": "2026-11-29T16:12:20.801Z",
  "files": [
   {
    "path": "images/1764298569306.jpeg",
@@ -197,34 +197,9 @@
    "size": 459666
   },
   {
-   "path": "novels/钨金编年史/1万物起源.md",
-   "name": "1万物起源.md",
-   "size": 10736
-  },
-  {
-   "path": "novels/钨金编年史/2一九六二.md",
-   "name": "2一九六二.md",
-   "size": 1051
-  },
-  {
-   "path": "novels/钨金编年史/3.0东方年表.md",
-   "name": "3.0东方年表.md",
-   "size": 4173
-  },
-  {
-   "path": "novels/钨金编年史/3.5樱花浴火.md",
-   "name": "3.5樱花浴火.md",
-   "size": 2728
-  },
-  {
-   "path": "novels/钨金编年史/4西方年表.md",
-   "name": "4西方年表.md",
-   "size": 41
-  },
-  {
-   "path": "novels/钨金编年史/5城市规划1962.md",
-   "name": "5城市规划1962.md",
-   "size": 19
+   "path": "novels/钨金编年史/万物起源.md",
+   "name": "万物起源.md",
+   "size": 11248
   },
   {
    "path": "novels/ideology_filenames_zh.json",
